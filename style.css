@@ -1,0 +1,112 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: linear-gradient(135deg, #020617, #020617, #0f172a);
+    font-family: 'Poppins', sans-serif;
+    color: #020617;
+    min-height: 100vh;
+}
+
+.background {
+    position: fixed;
+    inset: 0;
+    background: radial-gradient(circle at top left, #1e293b, transparent 60%),
+                radial-gradient(circle at bottom right, #020617, transparent 70%);
+    z-index: -1;
+}
+
+.page {
+    max-width: 900px;
+    margin: 60px auto;
+    padding: 20px;
+}
+
+.glass {
+    background: rgba(255,255,255,0.9);
+    border-radius: 18px;
+    padding: 28px;
+    margin-bottom: 22px;
+    backdrop-filter: blur(12px);
+    box-shadow: 0 15px 35px rgba(0,0,0,.25);
+}
+
+.profile {
+    text-align: center;
+}
+
+.profile h1 {
+    font-size: 38px;
+    font-weight: 700;
+}
+
+.role {
+    margin-top: 8px;
+    font-size: 18px;
+    color: #334155;
+}
+
+.contact {
+    margin-top: 8px;
+    font-size: 14px;
+    color: #475569;
+}
+
+h2 {
+    margin-bottom: 14px;
+    font-size: 20px;
+    color: #020617;
+}
+
+.skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.skills span {
+    background: linear-gradient(135deg, #020617, #1e293b);
+    color: white;
+    padding: 7px 14px;
+    border-radius: 999px;
+    font-size: 13px;
+}
+
+.job h3 {
+    margin-top: 10px;
+    font-size: 16px;
+}
+
+.job p {
+    font-size: 14px;
+    color: #475569;
+}
+
+ul {
+    margin-left: 18px;
+    color: #334155;
+}
+
+li {
+    margin-bottom: 6px;
+}
+.glass {
+    transition: all .3s ease;
+}
+
+.glass:hover {
+    transform: translateY(-6px) scale(1.01);
+    box-shadow: 0 20px 45px rgba(0,0,0,.35);
+}
+.skills span {
+    transition: all .25s ease;
+    cursor: default;
+}
+
+.skills span:hover {
+    transform: translateY(-4px) scale(1.08);
+    box-shadow: 0 8px 20px rgba(0,0,0,.35);
+}
